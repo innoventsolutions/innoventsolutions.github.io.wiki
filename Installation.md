@@ -7,12 +7,12 @@ If you are familiar with using the Eclipse Update manager, then all you will nee
 
 For BIRT 2.5.1 the update URL is.  Full update instructions at [Install 2.5.1](install_251)
 ```
- https://github.com/SteveSchafer-Innovent/steveschafer-innovent.github.io/2.5.2
+ http://innoventsolutions.github.io/2.5.2
 ```
 
 For BIRT 2.3.2 the update URL is.  Full update instructions at [Install 2.3.2](install_232)
 ```
- https://github.com/SteveSchafer-Innovent/steveschafer-innovent.github.io/2.3.2
+ http://innoventsolutions.github.io/2.3.2
 ```
 
 When deploying to a ReportEngine you need to be move the plugin jar files to the
