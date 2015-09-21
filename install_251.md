@@ -1,4 +1,4 @@
-# Installation Instructions 2.5.1 and Later #
+# Installation instructions 2.5.1 and later #
 
 Go to the Help Install New Software menu choice
 
