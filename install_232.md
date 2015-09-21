@@ -1,22 +1,22 @@
-# Installation Instructions 2.3.2 #
+# Installation instructions for 2.3.2 #
 
 
-First thing is to go to the Help menu and select Software Updates.
+First thing go to the Help menu and select **Software Updates...**.
 
 ![http://innoventsolutions.github.io/images/install_232_1.png](http://innoventsolutions.github.io/images/install_232_1.png)
 
-You will then see the Eclipse Update Manager dialog.  You need to select the Available Software tab, and then click Add Site.
+You will then see the Eclipse Update Manager dialog.  You need to select the _Available Software_ tab, and then click **Add Site...**.
 
 ![http://innoventsolutions.github.io/images/install_232_2.png](http://innoventsolutions.github.io/images/install_232_2.png)
 
-On the update site dialog, add the following URL
+On the update site dialog, add the following URL:
 ```
  http://svn.codespot.com/a/eclipselabs.org/birt-innovent-update/branches/2.3.2/birt.innovent.update
 ```
 
 ![http://innoventsolutions.github.io/images/install_232_3.png](http://innoventsolutions.github.io/images/install_232_3.png)
 
-You should now see the innovent update site, you need to select the check boxes for the items you would like to install, and then press the Install button in the upper right corner.
+You should now see the innovent update site, you need to select the check boxes for the items you would like to install, and then press the **Install** button in the upper right corner.
 
 ![http://innoventsolutions.github.io/images/install_232_4.png](http://innoventsolutions.github.io/images/install_232_4.png)
 
