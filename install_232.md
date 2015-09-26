@@ -11,7 +11,7 @@ You will then see the Eclipse Update Manager dialog.  You need to select the _Av
 
 On the update site dialog, add the following URL:
 ```
- http://svn.codespot.com/a/eclipselabs.org/birt-innovent-update/branches/2.3.2/birt.innovent.update
+ http://innoventsolutions.github.io/2.3.2/
 ```
 
 ![http://innoventsolutions.github.io/images/install_232_3.png](http://innoventsolutions.github.io/images/install_232_3.png)
