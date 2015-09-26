@@ -10,7 +10,7 @@ The update manager dialog comes up. Click the <b>Add...</b> button.
 
 When the Add Site dialog box appears, give the site a name such as <i>innovent update</i> and paste in the following URL:
 ```
-http://svn.codespot.com/a/eclipselabs.org/birt-innovent-update/branches/2.5.2/birt.innovent.update/
+http://innoventsolutions.codespot.io/2.5.2/
 ```
 ![http://innoventsolutions.github.io/images/install_251_3.png](http://innoventsolutions.github.io/images/install_251_3.png)
 
