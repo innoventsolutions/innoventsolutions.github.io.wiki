@@ -10,7 +10,7 @@ The update manager dialog comes up. Click the <b>Add...</b> button.
 
 When the Add Site dialog box appears, give the site a name such as <i>innovent update</i> and paste in the following URL:
 ```
-http://innoventsolutions.codespot.io/2.5.2/
+http://innoventsolutions.github.io/2.5.2
 ```
 ![http://innoventsolutions.github.io/images/install_251_3.png](http://innoventsolutions.github.io/images/install_251_3.png)
 
@@ -30,6 +30,6 @@ You will have a security warning about unsigned software click <b>OK</b>.
 
 ![http://innoventsolutions.github.io/images/install_251_7.png](http://innoventsolutions.github.io/images/install_251_7.png)
 
-Finally, you will be asked to <b>re-start</b> Eclipse.
+Finally, you will to <b>restart</b> Eclipse for the changes to take effect.
 
 ![http://innoventsolutions.github.io/images/install_251_8.png](http://innoventsolutions.github.io/images/install_251_8.png)
