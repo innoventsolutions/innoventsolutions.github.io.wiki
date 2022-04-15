@@ -26,7 +26,7 @@ After accepting the license agreement, and click <b>Finish</b>.
 
 ![http://innoventsolutions.github.io/images/install_251_6.png](http://innoventsolutions.github.io/images/install_251_6.png)
 
-You will have a security warning about unsigned software click <b>OK</b>.
+You will have a security warning about unsigned software click <b>Trust Selected</b>.
 
 ![http://innoventsolutions.github.io/images/install_251_7.png](http://innoventsolutions.github.io/images/install_251_7.png)
 
