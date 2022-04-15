@@ -1,5 +1,7 @@
 # Installation instructions 2.5.1 and later #
 
+This has been verified up to version 4.9 of BIRT.
+
 Go to the Help -> <b>Install New Software...</b> menu choice
 
 ![http://innoventsolutions.github.io/images/install_251_1.png](http://innoventsolutions.github.io/images/install_251_1.png)
