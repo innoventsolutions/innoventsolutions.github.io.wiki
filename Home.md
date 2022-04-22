@@ -8,8 +8,10 @@ We are a consulting firm and a member of the BIRT project team since 2004.  As c
 </tr>
 </table>
 
-Innovent has developed and is developing Open Source tools that can be used to develop, deploy and integrate BIRT reports.  In this repository, we host the Eclipse Update site that allows you to add our components to your Eclipse installation. It has been validated that the Update site is compatible with the latest BIRT version 4.5.0.
-
+Innovent has developed and is developing Open Source tools that can be used to develop, deploy and integrate BIRT reports.  In this repository, we host the Eclipse Update site that allows you to add our components to your Eclipse installation.
+<br/><br/>
+It has been validated that the Update site is compatible with the latest BIRT version 4.9.0.
+<br/><br/>
 If you are using BIRT 2.5.1 or later the URL to paste into your Eclipse update manager is
 ```
  http://innoventsolutions.github.io/2.5.2
@@ -26,4 +28,4 @@ If you would like to see the source or contribute to any of the projects you sho
   * [BIRT Functions](https://github.com/innoventsolutions/birt-functions-lib)
   * [BIRT Controls](https://github.com/innoventsolutions/birt-controls-lib)
 
-The software in this project has been donated back to the BIRT community by Blackboard and Innovent under an Eclipse Public License 1.0.
+The software in this project has been donated back to the BIRT community by Blackboard and Innovent under an Eclipse Public License 2.0.
