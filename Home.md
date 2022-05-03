@@ -2,7 +2,7 @@
 <tr>
 <td>
 <a href='http://www.innoventsolutions.com/birt-consulting.html'>
-<img src='http://innoventsolutions.github.io/images/Innovent_Logo_icon.jpg' width="190px"/>
+<img src='http://innoventsolutions.github.io/images/Innovent_Logo_icon.jpg' width="300px"/>
 </a>
 </td>
 <td>
