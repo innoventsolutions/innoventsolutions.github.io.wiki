@@ -1,6 +1,6 @@
 # Installation instructions 2.5.1 and later #
 
-This has been verified up to version 4.9 of BIRT.
+This has been verified up to version 4.10.0 of BIRT.
 
 Go to the Help -> <b>Install New Software...</b> menu choice
 
