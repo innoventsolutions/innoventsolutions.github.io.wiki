@@ -30,5 +30,6 @@ If you would like to see the source or contribute to any of the projects you sho
 
   * [BIRT Functions](https://github.com/innoventsolutions/birt-functions-lib)
   * [BIRT Controls](https://github.com/innoventsolutions/birt-controls-lib)
+  * [BIRT Aggregations](https://github.com/innoventsolutions/birt-aggregations-lib)
 
 The software in this project has been donated back to the BIRT community by Blackboard and Innovent under an Eclipse Public License 2.0.
