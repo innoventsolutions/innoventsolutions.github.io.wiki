@@ -8,4 +8,4 @@
 
 [Install 2.3.2](install_232)
 
-[Install 2.5.1 or later](install_251)
+[Install 2.5.1 or later](Install-2.5.1-and-later)
